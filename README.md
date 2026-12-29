@@ -49,13 +49,13 @@ Using the cleaning rules in the notebook:
 ## Visualizations
 
 ### Revenue by category
-![Revenue by category](outputs/revenue_by_category.png)
+![revenue by category](revenue_by_category.png)
 
 ### Orders by city
-![Orders by city](outputs/orders_by_city.png)
+![orders by city](orders_by_city.png)
 
 ### Monthly revenue trend
-![Monthly revenue trend](outputs/monthly_revenue_trend.png)
+![monthly revenue trend](monthly_revenue_trend.png)
 
 ## Repository structure
 
