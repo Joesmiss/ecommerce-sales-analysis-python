@@ -73,15 +73,3 @@ ecommerce-sales-analysis-python/
 ├── README.md
 └── requirements.txt
 ```
-
-## Run the project
-
-1. Clone or download this repository.
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Open `notebooks/ecommerce_sales_analysis.ipynb` in JupyterLab.
-4. Run the cells from top to bottom.
