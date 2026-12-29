@@ -56,20 +56,3 @@ Using the cleaning rules in the notebook:
 
 ### Monthly revenue trend
 ![monthly revenue trend](monthly_revenue_trend.png)
-
-## Repository structure
-
-```text
-ecommerce-sales-analysis-python/
-├── data/
-│   └── bootcamp_ecommerce_sales_dataset_anonymized.csv
-├── notebooks/
-│   └── ecommerce_sales_analysis.ipynb
-├── outputs/
-│   ├── cleaned_ecommerce_sales.csv
-│   ├── revenue_by_category.png
-│   ├── orders_by_city.png
-│   └── monthly_revenue_trend.png
-├── README.md
-└── requirements.txt
-```
