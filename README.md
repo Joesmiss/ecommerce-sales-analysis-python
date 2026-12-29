@@ -85,7 +85,3 @@ pip install -r requirements.txt
 
 3. Open `notebooks/ecommerce_sales_analysis.ipynb` in JupyterLab.
 4. Run the cells from top to bottom.
-
-## Limitations and next steps
-
-This is a small practice dataset. The imputation logic assumes that recorded revenue equals quantity multiplied by unit price after discount. That assumption should be validated against source-system rules before use in production or financial reporting. One invalid date remains and is excluded from monthly trend analysis. Further work could include product profitability, payment-method analysis and customer-level trends.
