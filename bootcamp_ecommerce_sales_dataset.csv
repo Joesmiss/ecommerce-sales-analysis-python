@@ -1,0 +1,122 @@
+Order_ID,Order_Date,Customer,City,Product,Category,Quantity,Unit_Price,Discount_Rate,Revenue,Cost,Payment_Method
+ORD0001,01/02/2026,Customer 018,Abuja,Wireless Mouse,Electronics,3.0,8500,0.0,25500.0,17874.0,Card
+ORD0002,04/01/2026,Customer 013,Lagos,Desk Lamp,Furniture,1.0,18500,0.0,18500.0,10171.27,Card
+ORD0003,23/02/2026,Customer 008,Abuja,Office Chair,Furniture,5.0,78000,0.05,370500.0,256144.09,Card
+ORD0004,05/02/2026,Customer 012,Abuja,Desk Lamp,Furniture,3.0,18500,0.0,55500.0,42577.6,Cash
+ORD0005,13/01/2026,Customer 018,Port Harcourt,Keyboard,Electronics,4.0,14500,0.0,58000.0,38344.83,Card
+ORD0006,11/01/2026,Customer 005,,Keyboard,Electronics,4.0,14500,0.0,58000.0,42271.64,Cash
+ORD0007,06/01/2026,Customer 013,Enugu,Office Chair,Furniture,1.0,78000,0.0,78000.0,55529.8,Card
+ORD0008,05/02/2026,Customer 015,Ibadan,Keyboard,Electronics,4.0,14500,0.15,49300.0,42353.52,Transfer
+ORD0009,27/03/2026,Customer 006,Port Harcourt,USB Drive,Electronics,2.0,7200,0.15,12240.0,10958.35,Card
+ORD0010,01/02/2026,Customer 017,Abuja,Notebook Pack,Stationery,5.0,3200,0.05,15200.0,9501.39,Transfer
+ORD0011,05/01/2026,Customer 010,Benin City,Wireless Mouse,Electronics,2.0,8500,0.0,17000.0,10205.94,Card
+ORD0012,25/03/2026,Customer 004,Ibadan,USB Drive,Electronics,2.0,7200,0.05,13680.0,10733.83,USSD
+ORD0013,01/02/2026,Customer 019,Enugu,Water Bottle,electronics ,2.0,6500,0.1,11700.0,8342.01,USSD
+ORD0014,29/01/2026,Customer 013,Abuja,Desk Lamp,Furniture,3.0,18500,0.1,49950.0,34857.04,Card
+ORD0015,29/03/2026,Customer 018,Ibadan,Notebook Pack,Stationery,2.0,3200,0.1,5760.0,3193.97,USSD
+ORD0016,02/02/2026,Customer 017,Kano,Planner,Stationery,5.0,4800,0.0,24000.0,16418.04,Card
+ORD0017,15/01/2026,Customer 008,Port Harcourt,Water Bottle,Lifestyle,3.0,6500,0.05,18525.0,10285.22,Card
+ORD0018,14/01/2026,Customer 009,Benin City,Notebook Pack,Stationery,5.0,3200,0.15,13600.0,9112.53,Transfer
+ORD0019,11/03/2026,Customer 001,Benin City,USB Drive,Electronics,2.0,7200,0.1,12960.0,10879.89,Cash
+ORD0020,16/02/2026,Customer 016,Benin City,Wireless Mouse,Electronics,1.0,8500,0.0,8500.0,4690.6,Transfer
+ORD0021,04/03/2026,Customer 013,Benin City,Keyboard,Electronics,1.0,14500,0.0,14500.0,11214.23,Transfer
+ORD0022,22/01/2026,Customer 019,Port Harcourt,Planner,Stationery,5.0,4800,0.1,21600.0,17801.52,USSD
+ORD0023,21/02/2026,Customer 004,Enugu,Office Chair,Furniture,3.0,78000,0.15,198900.0,138534.12,USSD
+ORD0024,09/01/2026,Customer 018,Port Harcourt,Office Chair,Furniture,2.0,78000,0.0,156000.0,102412.85,Transfer
+ORD0025,10/01/2026,Customer 013,Enugu,Office Chair,Furniture,1.0,78000,0.15,66300.0,38817.65,Card
+ORD0026,07/03/2026,Customer 011,Abuja,USB Drive,Electronics,1.0,7200,0.0,7200.0,4900.99,Transfer
+ORD0027,15/03/2026,Customer 008,Ibadan,Notebook Pack,Stationery,5.0,3200,0.0,16000.0,11446.17,USSD
+ORD0028,not-a-date,Customer 004,Ibadan,Keyboard,Electronics,1.0,14500,0.0,14500.0,8802.57,USSD
+ORD0029,21/02/2026,Customer 011,Enugu,Keyboard,Electronics,1.0,14500,0.0,14500.0,10442.58,Card
+ORD0030,10/03/2026,Customer 015,Ibadan,Office Chair,Furniture,2.0,78000,0.0,156000.0,94624.06,Cash
+ORD0031,26/02/2026,Customer 005,Benin City,Office Chair,Furniture,1.0,78000,0.1,70200.0,39731.06,Card
+ORD0032,22/02/2026,Customer 014,Ibadan,Office Chair,Furniture,2.0,78000,0.05,148200.0,84883.37,USSD
+ORD0033,01/01/2026,Customer 011,Ibadan,Notebook Pack,Stationery,4.0,3200,0.0,12800.0,9701.83,USSD
+ORD0034,26/03/2026,Customer 020,Enugu,Desk Lamp,Furniture,,18500,0.05,87875.0,48695.61,Cash
+ORD0035,11/03/2026,Customer 004,Lagos,Wireless Mouse,Electronics,5.0,8500,0.15,36125.0,24398.46,Card
+ORD0036,09/03/2026,Customer 013,Abuja,Planner,Stationery,5.0,4800,0.0,24000.0,18437.61,Card
+ORD0037,09/01/2026,Customer 012,Enugu,Keyboard,Electronics,5.0,14500,0.0,72500.0,43582.12,Transfer
+ORD0038,11/01/2026,Customer 013,Ibadan,Wireless Mouse,Electronics,5.0,8500,0.15,36125.0,27841.82,Cash
+ORD0039,31/01/2026,Customer 009,Port Harcourt,Office Chair,Furniture,3.0,78000,0.05,222300.0,121507.66,Cash
+ORD0040,02/01/2026,Customer 005,Ibadan,USB Drive,Electronics,1.0,7200,0.1,6480.0,5612.66,Card
+ORD0041,03/02/2026,Customer 014,Abuja,Office Chair,Furniture,5.0,78000,0.0,390000.0,290261.11,Transfer
+ORD0042,26/02/2026,Customer 006,Benin City,Water Bottle,Lifestyle,2.0,6500,0.1,11700.0,8983.81,Card
+ORD0043,18/01/2026,Customer 008,Port Harcourt,Water Bottle,Lifestyle,1.0,6500,0.0,6500.0,4854.94,Transfer
+ORD0044,27/01/2026,Customer 009,Enugu,Water Bottle,Lifestyle,5.0,6500,0.0,32500.0,17585.07,Cash
+ORD0045,07/01/2026,Customer 007,Lagos,Planner,Stationery,3.0,4800,0.15,12240.0,8741.85,
+ORD0046,17/01/2026,Customer 011,Enugu,Wireless Mouse,Electronics,3.0,8500,0.0,25500.0,13476.1,USSD
+ORD0047,02/01/2026,Customer 008,Lagos,Desk Lamp,Furniture,5.0,18500,0.0,92500.0,70625.16,Transfer
+ORD0048,16/03/2026,Customer 008,Kano,Wireless Mouse,Electronics,3.0,8500,0.0,25500.0,15527.87,Card
+ORD0049,15/02/2026,Customer 020,Abuja,USB Drive,Electronics,1.0,7200,0.15,6120.0,3994.98,Card
+ORD0050,20/01/2026,Customer 006,Abuja,Desk Lamp,Furniture,5.0,18500,0.0,92500.0,71489.72,Transfer
+ORD0051,12/02/2026,Customer 021,Benin City,Wireless Mouse,Electronics,2.0,8500,0.05,16150.0,12251.4,Transfer
+ORD0052,18/02/2026,Customer 009,Benin City,Notebook Pack,Stationery,1.0,3200,0.0,3200.0,2360.25,Transfer
+ORD0053,09/02/2026,Customer 004,Benin City,Planner,Stationery,3.0,4800,0.0,14400.0,7875.03,Transfer
+ORD0054,09/01/2026,Customer 003,Benin City,USB Drive,Electronics,3.0,7200,0.0,21600.0,12643.43,USSD
+ORD0055,15/01/2026,Customer 008,Port Harcourt,USB Drive,Electronics,1.0,7200,0.0,7200.0,4710.07,Cash
+ORD0056,25/02/2026,Customer 011,Port Harcourt,Keyboard,Electronics,5.0,14500,0.15,61625.0,51904.81,USSD
+ORD0057,15/03/2026,Customer 017,Abuja,Keyboard,Electronics,4.0,14500,0.0,58000.0,28612.33,USSD
+ORD0058,25/02/2026,Customer 002,lagos,Office Chair,Furniture,3.0,78000,0.15,198900.0,176958.11,Cash
+ORD0059,09/02/2026,Customer 018,Enugu,Water Bottle,Lifestyle,5.0,6500,0.05,30875.0,18780.28,Cash
+ORD0060,23/02/2026,Customer 008,Enugu,Notebook Pack,Stationery,2.0,3200,0.05,6080.0,4372.45,Transfer
+ORD0061,12/03/2026,Customer 017,Benin City,Water Bottle,Lifestyle,4.0,6500,0.0,26000.0,14850.22,Transfer
+ORD0062,26/02/2026,Customer 021,Ibadan,USB Drive,Electronics,4.0,7200,0.15,24480.0,15670.38,USSD
+ORD0063,07/03/2026,Customer 012,Enugu,Keyboard,Electronics,3.0,14500,0.15,36975.0,28961.35,Card
+ORD0064,26/01/2026,Customer 015,Abuja,Water Bottle,Lifestyle,2.0,6500,0.0,13000.0,6420.23,USSD
+ORD0065,23/02/2026,Customer 017,Enugu,Keyboard,Electronics,4.0,14500,0.1,52200.0,31223.17,USSD
+ORD0066,19/01/2026,Customer 016,Enugu,Desk Lamp,Furniture,2.0,18500,0.15,31450.0,17821.55,Card
+ORD0067,31/03/2026,Customer 021,Kano,Office Chair,Furniture,2.0,78000,0.05,148200.0,77230.22,Transfer
+ORD0068,01/03/2026,Customer 018,Enugu,Planner,Stationery,2.0,4800,0.1,8640.0,7453.13,Cash
+ORD0069,27/02/2026,Customer 005,Abuja,Desk Lamp,Furniture,5.0,18500,0.15,78625.0,68306.48,USSD
+ORD0070,08/03/2026,Customer 009,Ibadan,Wireless Mouse ,Furniture,3.0,78000,0.15,198900.0,129115.06,USSD
+ORD0071,04/02/2026,Customer 014,Port Harcourt,Water Bottle,Lifestyle,2.0,6500,0.0,13000.0,9722.8,Card
+ORD0072,19/02/2026,Customer 019,Enugu,Notebook Pack,Stationery,2.0,3200,0.0,6400.0,4428.32,Card
+ORD0073,11/03/2026,Customer 021,Ibadan,Desk Lamp,Furniture,3.0,18500,0.05,52725.0,27676.72,USSD
+ORD0074,18/02/2026,Customer 003,Ibadan,Wireless Mouse,Electronics,5.0,8500,0.0,42500.0,32419.96,Cash
+ORD0075,11/03/2026,Customer 003,Benin City,Desk Lamp,Furniture,5.0,18500,0.1,83250.0,69314.26,USSD
+ORD0076,04/03/2026,Customer 015,Lagos,Water Bottle,Lifestyle,4.0,6500,0.05,24700.0,15101.81,USSD
+ORD0077,21/03/2026,Customer 012,Kano,Planner,Stationery,2.0,4800,0.0,9600.0,7219.96,Card
+ORD0078,01/03/2026,Customer 014,Abuja,Desk Lamp,Furniture,2.0,18500,0.0,37000.0,20647.74,Cash
+ORD0079,13/02/2026,Customer 004,Benin City,Planner,Stationery,3.0,4800,0.05,13680.0,8114.07,USSD
+ORD0080,03/01/2026,Customer 009,Enugu,Keyboard,Electronics,4.0,14500,0.1,52200.0,28746.29,Cash
+ORD0081,04/01/2026,Customer 015,Abuja,Keyboard,Electronics,1.0,14500,0.0,14500.0,10610.65,Transfer
+ORD0082,27/03/2026,Customer 015,Lagos,Notebook Pack,Stationery,4.0,3200,0.1,,9783.39,USSD
+ORD0083,19/03/2026,Customer 009,Kano,USB Drive,Electronics,2.0,7200,0.15,12240.0,10015.3,Transfer
+ORD0084,04/01/2026,Customer 020,Port Harcourt,Keyboard,Electronics,5.0,14500,0.1,65250.0,49532.3,USSD
+ORD0085,17/03/2026,Customer 003,Enugu,Office Chair,Furniture,1.0,78000,0.15,66300.0,43122.68,Cash
+ORD0086,06/01/2026,Customer 017,Port Harcourt,Keyboard,Electronics,5.0,14500,0.1,65250.0,44117.22,Cash
+ORD0087,23/02/2026,Customer 014,Benin City,USB Drive,Electronics,1.0,7200,0.05,6840.0,3683.96,Cash
+ORD0088,23/01/2026,Customer 005,Enugu,Notebook Pack,Stationery,4.0,3200,0.1,11520.0,9851.42,Cash
+ORD0089,25/02/2026,Customer 017,Benin City,Planner,Stationery,4.0,4800,0.15,16320.0,12628.65,Cash
+ORD0090,27/02/2026,Customer 015,Abuja,Keyboard,Electronics,3.0,14500,0.05,41325.0,28316.54,USSD
+ORD0091,11/02/2026,Customer 010,Abuja,Wireless Mouse,Electronics,4.0,8500,0.05,32300.0,18483.62,Cash
+ORD0092,31/03/2026,Customer 010,Port Harcourt,Water Bottle,Lifestyle,5.0,6500,0.1,29250.0,15698.97,Transfer
+ORD0093,04/03/2026,Customer 014,Kano,Office Chair,Furniture,4.0,78000,0.0,312000.0,214401.03,USSD
+ORD0094,07/02/2026,Customer 005,Abuja,Wireless Mouse,Electronics,1.0,8500,0.05,8075.0,5844.06,Cash
+ORD0095,12/03/2026,Customer 013,Kano,USB Drive,Electronics,4.0,7200,0.0,28800.0,17500.35,Cash
+ORD0096,09/02/2026,Customer 006,Port Harcourt,Planner,FURNITURE,3.0,4800,0.0,14400.0,7433.23,Transfer
+ORD0097,30/03/2026,Customer 010,Abuja,Keyboard,Electronics,5.0,14500,0.0,72500.0,39506.37,USSD
+ORD0098,25/01/2026,Customer 009,Port Harcourt,Water Bottle,Lifestyle,1.0,6500,0.0,6500.0,3823.72,Cash
+ORD0099,06/01/2026,Customer 002,Lagos,Notebook Pack,Stationery,3.0,3200,0.1,8640.0,5449.35,Transfer
+ORD0100,15/03/2026,Customer 016,Port Harcourt,Keyboard,Electronics,1.0,14500,0.05,13775.0,9042.41,Cash
+ORD0101,03/03/2026,Customer 012,Lagos,Wireless Mouse,Electronics,3.0,8500,0.0,25500.0,15305.41,Card
+ORD0102,20/01/2026,Customer 013,Benin City,Wireless Mouse,Electronics,2.0,8500,0.1,15300.0,13000.54,Card
+ORD0103,23/02/2026,Customer 015,Kano,Keyboard,Electronics,5.0,14500,0.1,65250.0,51998.61,Transfer
+ORD0104,26/02/2026,Customer 007,Port Harcourt,Desk Lamp,Furniture,4.0,18500,0.1,66600.0,57498.69,Cash
+ORD0105,13/01/2026,Customer 013,Benin City,Wireless Mouse,Electronics,5.0,8500,0.0,42500.0,28375.32,Cash
+ORD0106,23/01/2026,Customer 014,Kano,Notebook Pack,Stationery,2.0,3200,0.0,6400.0,3372.54,USSD
+ORD0107,05/01/2026,Customer 005,Abuja,Planner,Stationery,3.0,4800,0.0,14400.0,9966.05,USSD
+ORD0108,22/03/2026,Customer 014,Kano,Office Chair,Furniture,3.0,78000,0.15,198900.0,168754.18,Transfer
+ORD0109,29/01/2026,Customer 021,Enugu,Keyboard,Electronics,5.0,14500,0.0,72500.0,54557.95,Transfer
+ORD0110,09/02/2026,Customer 014,Kano,Wireless Mouse,Electronics,2.0,8500,0.15,14450.0,12363.63,Cash
+ORD0111,30/03/2026,,Port Harcourt,Keyboard,Electronics,4.0,14500,0.15,49300.0,34843.65,Cash
+ORD0112,11/01/2026,Customer 007,Kano,Planner,Stationery,4.0,4800,0.0,19200.0,14339.08,Cash
+ORD0113,12/01/2026,Customer 017,Abuja,Water Bottle,Lifestyle,1.0,6500,0.15,5525.0,4750.12,Card
+ORD0114,02/03/2026,Customer 009,Kano,Wireless Mouse,Electronics,2.0,8500,0.15,14450.0,10415.37,Cash
+ORD0115,12/01/2026,Customer 012,Ibadan,Desk Lamp,Furniture,4.0,18500,0.0,74000.0,44585.33,Cash
+ORD0116,22/02/2026,Customer 018,Enugu,Notebook Pack,Stationery,3.0,3200,0.05,9120.0,5438.07,USSD
+ORD0117,12/01/2026,Customer 008,Port Harcourt,Wireless Mouse,Electronics,4.0,8500,0.0,34000.0,19617.39,USSD
+ORD0118,01/03/2026,Customer 007,Ibadan,Wireless Mouse,Electronics,5.0,8500,0.0,42500.0,22791.68,Cash
+ORD0119,07/01/2026,Customer 017,Abuja,Planner,Stationery,4.0,4800,0.0,19200.0,12379.51,Cash
+ORD0120,04/01/2026,Customer 005,Enugu,Planner,Stationery,1.0,4800,0.1,4320.0,3455.01,Transfer
+ORD0009,27/03/2026,Customer 006,Port Harcourt,USB Drive,Electronics,2.0,7200,0.15,12240.0,10958.35,Card
